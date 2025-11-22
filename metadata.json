@@ -1,0 +1,5 @@
+{
+  "name": "VulnTrace Security Gate",
+  "description": "An AI-powered security dashboard for detecting vulnerability reachability and enforcing CI/CD gates.",
+  "requestFramePermissions": []
+}
